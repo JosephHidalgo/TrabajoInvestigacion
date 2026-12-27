@@ -1,0 +1,46 @@
+{
+ "Regresi\u00f3n Log\u00edstica": {
+  "sm_ratio": 0.7059434261526274,
+  "C": 0.009683784067772283
+ },
+ "\u00c1rbol de Decisi\u00f3n": {
+  "sm_ratio": 0.37066958402572964,
+  "max_depth": 9,
+  "min_samples_leaf": 18,
+  "min_samples_split": 12,
+  "criterion": "gini"
+ },
+ "Random Forest": {
+  "sm_ratio": 0.2814226075161117,
+  "n_estimators": 600,
+  "max_depth": 10,
+  "min_samples_leaf": 3,
+  "max_features": "log2"
+ },
+ "Red Neuronal (ANN)": {
+  "sm_ratio": 0.8996321093312014,
+  "hidden": "32-16",
+  "alpha": 0.021368329072358756,
+  "lr": 0.0004335281794951569
+ },
+ "XGBoost": {
+  "sm_ratio": 0.4762775115758423,
+  "n_estimators": 400,
+  "max_depth": 4,
+  "learning_rate": 0.027073063862371103,
+  "subsample": 0.8540267095810046,
+  "colsample_bytree": 0.5019634358330176,
+  "min_child_weight": 2,
+  "reg_lambda": 0.020075872202772554
+ },
+ "LightGBM": {
+  "sm_ratio": 0.6706940957370714,
+  "n_estimators": 300,
+  "num_leaves": 16,
+  "learning_rate": 0.021068587381437406,
+  "subsample": 0.83863389351166,
+  "colsample_bytree": 0.6798580726110275,
+  "min_child_samples": 38,
+  "reg_lambda": 0.009330295018819646
+ }
+}

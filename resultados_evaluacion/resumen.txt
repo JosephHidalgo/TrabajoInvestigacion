@@ -1,0 +1,10 @@
+========================================================================
+RESUMEN FINAL DE LA EVALUACIÓN
+========================================================================
+• Partición: train 1020 créditos (112 morosos) | test 338 créditos (37 morosos) | sin clientes compartidos
+• Modelo elegido: XGBoost | AUC-CV = 0.795 | AUC test = 0.730 [0.634 - 0.813]
+• En test (umbral 0.20): recall = 0.49, precision = 0.25, F1 = 0.33, accuracy = 0.78 (trivial = 0.89)
+• Variables más influyentes: ['ingreso_mensual_estimado', 'tipo_vivienda', 'mora_previa']
+• Solo vigentes: AUC-CV = 0.871 | AUC test = 0.790
+• Isolation Forest (solo no morosos): AUC = 0.512
+• H1 (asertividad/AUC > 0.80): ver sección 3

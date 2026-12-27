@@ -1,0 +1,7 @@
+,AUC-CV (Optuna),AUC-OOF
+XGBoost,0.795,0.7855
+Regresión Logística,0.7907,0.7814
+LightGBM,0.7904,0.7803
+Random Forest,0.7782,0.7716
+Red Neuronal (ANN),0.7562,0.74
+Árbol de Decisión,0.7183,0.7119

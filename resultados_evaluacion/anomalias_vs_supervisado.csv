@@ -1,0 +1,4 @@
+,AUC test
+Isolation Forest (sin etiquetas),0.484960043099578
+Isolation Forest (solo no morosos),0.5117176977642093
+XGBoost (supervisado),0.7302684744545211

@@ -1,0 +1,6 @@
+q,creditos,morosos,pct_moroso
+Q1 (menor riesgo),68,2,2.9
+Q2,67,3,4.5
+Q3,68,5,7.4
+Q4,67,11,16.4
+Q5 (mayor riesgo),68,16,23.5

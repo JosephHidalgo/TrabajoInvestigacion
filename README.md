@@ -149,5 +149,3 @@ entidad, con fines exclusivamente académicos.
 | `po.docx` | Guion de sustentación (17–20 min) con preguntas probables del jurado |
 
 ---
-
-*Joseph Henry Hidalgo Neira · 2026*
